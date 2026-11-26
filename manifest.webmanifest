@@ -1,0 +1,20 @@
+{
+  "name": "Lineages of Thought and Form",
+  "short_name": "Lineages",
+  "description": "Art, architecture, philosophy, music and literature from 1800 to today as interactive family trees on a timeline and a radial disc.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#13171c",
+  "theme_color": "#13171c",
+  "categories": ["education", "reference"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Radial view", "url": "./#radial", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
